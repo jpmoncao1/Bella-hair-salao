@@ -1,0 +1,641 @@
+:root {
+    --bg: #fffaf7;
+    --surface: rgba(255, 255, 255, 0.82);
+    --surface-strong: #ffffff;
+    --text: #2f2431;
+    --muted: #6f5d69;
+    --primary: #c96a85;
+    --primary-dark: #a94c68;
+    --border: rgba(132, 92, 112, 0.18);
+    --shadow: 0 18px 45px rgba(99, 55, 74, 0.14);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background:
+        radial-gradient(circle at top left, rgba(243, 201, 182, 0.55), transparent 30%),
+        radial-gradient(circle at top right, rgba(201, 106, 133, 0.18), transparent 24%),
+        linear-gradient(180deg, #fffdfb 0%, var(--bg) 55%, #fff3ef 100%);
+    color: var(--text);
+    min-height: 100vh;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 5vw;
+    background: rgba(255, 250, 247, 0.85);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(16px);
+}
+
+.brand-link {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    text-decoration: none;
+}
+
+.brand-mark {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 18px rgba(169, 76, 104, 0.22));
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: "Playfair Display", serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.brand-tagline {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.menu-toggle,
+.theme-toggle {
+    border: 0;
+    border-radius: 999px;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    background: var(--surface-strong);
+    color: var(--primary-dark);
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.menu-toggle:hover,
+.theme-toggle:hover,
+.btn:hover,
+.contact-chip:hover {
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    list-style: none;
+}
+
+.main-nav a {
+    text-decoration: none;
+    font-weight: 500;
+    color: var(--muted);
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+    color: var(--primary-dark);
+}
+
+main section,
+.site-footer {
+    padding-left: 5vw;
+    padding-right: 5vw;
+}
+
+.hero,
+.services-section,
+.schedule-section,
+.testimonials-section {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.9fr);
+    gap: 2rem;
+    align-items: center;
+}
+
+.eyebrow {
+    display: inline-flex;
+    padding: 0.4rem 0.85rem;
+    background: rgba(201, 106, 133, 0.12);
+    border: 1px solid rgba(201, 106, 133, 0.18);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--primary-dark);
+    margin-bottom: 1.1rem;
+}
+
+.hero h1,
+.section-heading h2,
+.site-footer h2 {
+    font-family: "Playfair Display", serif;
+    line-height: 1.08;
+}
+
+.hero h1 {
+    font-size: clamp(2.4rem, 5vw, 4.5rem);
+    max-width: 12ch;
+    margin-bottom: 1rem;
+}
+
+.hero p,
+.section-heading p,
+.service-content p,
+.testimonial-card p,
+.site-footer p,
+.summary-card p,
+.info-card li {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.8rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid transparent;
+    transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: #fff;
+    box-shadow: 0 18px 30px rgba(201, 106, 133, 0.24);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.7);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+.hero-highlights {
+    list-style: none;
+    margin-top: 1.7rem;
+    display: grid;
+    gap: 0.8rem;
+}
+
+.hero-highlights li,
+.benefit-list li,
+.info-card li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.hero-highlights i,
+.info-card i {
+    color: var(--primary);
+}
+
+.hero-panel {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-card,
+.service-card,
+.form-card,
+.info-card,
+.summary-card,
+.testimonial-card {
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.62);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(14px);
+}
+
+.hero-card {
+    width: min(100%, 390px);
+    padding: 2rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 241, 236, 0.92));
+}
+
+.hero-card-title,
+.summary-label {
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin-bottom: 1rem;
+}
+
+.slot-list {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.slot-list:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.slot-list span {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-bottom: 0.35rem;
+}
+
+.section-heading {
+    max-width: 760px;
+    margin-bottom: 2.2rem;
+}
+
+.section-heading h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    margin-bottom: 0.9rem;
+}
+
+.services-grid,
+.testimonial-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.service-card {
+    overflow: hidden;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 26px 44px rgba(99, 55, 74, 0.16);
+}
+
+.service-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.service-content {
+    padding: 1.4rem;
+}
+
+.service-badge {
+    display: inline-block;
+    margin-bottom: 0.85rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--primary-dark);
+    background: rgba(201, 106, 133, 0.12);
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+}
+
+.service-content h3,
+.summary-card h3,
+.info-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.service-card-accent {
+    background: linear-gradient(160deg, rgba(201, 106, 133, 0.16), rgba(243, 201, 182, 0.48));
+}
+
+.benefit-list,
+.info-card ul {
+    list-style: none;
+    display: grid;
+    gap: 0.9rem;
+    margin-top: 1rem;
+}
+
+.schedule-section {
+    background: linear-gradient(180deg, rgba(36, 22, 31, 0.96), rgba(52, 33, 44, 0.96));
+    color: #fff;
+}
+
+.schedule-section .section-heading p,
+.schedule-section .summary-card p,
+.schedule-section .info-card li {
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.schedule-section .eyebrow {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+.schedule-layout {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.9fr) minmax(0, 1.25fr);
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.schedule-info {
+    display: grid;
+    gap: 1rem;
+}
+
+.info-card,
+.summary-card,
+.form-card {
+    padding: 1.6rem;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.09);
+}
+
+.summary-card {
+    background: linear-gradient(180deg, rgba(201, 106, 133, 0.28), rgba(255, 255, 255, 0.08));
+}
+
+.summary-card h3 {
+    color: #fff;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.form-grid label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.09);
+    color: #fff;
+    padding: 0.95rem 1rem;
+    outline: none;
+}
+
+.form-grid select option {
+    color: #24161f;
+}
+
+.form-grid input::placeholder,
+.form-grid textarea::placeholder {
+    color: rgba(255, 255, 255, 0.62);
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 1rem;
+    border: 0;
+    cursor: pointer;
+}
+
+.form-message {
+    min-height: 1.75rem;
+    margin-top: 1rem;
+    color: #ffe7ee;
+    font-weight: 500;
+}
+
+.testimonial-grid {
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.testimonial-card {
+    padding: 1.5rem;
+}
+
+.testimonial-card strong {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--primary-dark);
+}
+
+.site-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    background: rgba(255, 255, 255, 0.72);
+    border-top: 1px solid rgba(132, 92, 112, 0.12);
+}
+
+.footer-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    align-items: center;
+}
+
+.contact-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.85rem 1.1rem;
+    text-decoration: none;
+    border-radius: 999px;
+    background: var(--surface-strong);
+    box-shadow: var(--shadow);
+}
+
+.contact-chip.whatsapp {
+    background: #25d366;
+    color: #fff;
+}
+
+body.dark {
+    --bg: #160f14;
+    --surface: rgba(34, 22, 29, 0.88);
+    --surface-strong: #2b1d25;
+    --text: #f9edf1;
+    --muted: #dcc6d0;
+    --primary: #ef8cac;
+    --primary-dark: #f5b2c8;
+    --border: rgba(255, 255, 255, 0.1);
+    --shadow: 0 20px 44px rgba(0, 0, 0, 0.28);
+}
+
+body.dark .site-header,
+body.dark .site-footer {
+    background: rgba(20, 12, 17, 0.78);
+}
+
+body.dark .schedule-section {
+    background: linear-gradient(180deg, rgba(10, 8, 9, 0.98), rgba(33, 20, 27, 0.98));
+}
+
+body.dark .contact-chip:not(.whatsapp),
+body.dark .menu-toggle,
+body.dark .theme-toggle,
+body.dark .btn-secondary {
+    background: rgba(43, 29, 37, 0.94);
+    color: var(--text);
+}
+
+@media (max-width: 980px) {
+    .site-header {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: grid;
+        order: 2;
+    }
+
+    .theme-toggle {
+        order: 3;
+    }
+
+    .main-nav {
+        width: 100%;
+        order: 4;
+        display: none;
+    }
+
+    .main-nav.open {
+        display: block;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1rem 0 0.4rem;
+    }
+
+    .hero,
+    .schedule-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 720px) {
+    .brand-mark {
+        width: 58px;
+        height: 58px;
+    }
+
+    .brand-name {
+        font-size: 1.45rem;
+    }
+
+    .brand-tagline {
+        font-size: 0.8rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero,
+    .services-section,
+    .schedule-section,
+    .testimonials-section {
+        padding-top: 3.2rem;
+        padding-bottom: 3.2rem;
+    }
+
+    .hero h1 {
+        max-width: 100%;
+    }
+
+    .hero-actions,
+    .footer-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn,
+    .contact-chip {
+        width: 100%;
+    }
+}
+
+@media (max-width: 520px) {
+    .site-header,
+    main section,
+    .site-footer {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .hero-card,
+    .service-content,
+    .form-card,
+    .info-card,
+    .summary-card,
+    .testimonial-card {
+        padding-left: 1.2rem;
+        padding-right: 1.2rem;
+    }
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil | Bella Hair</title>
+    <link rel="icon" type="image/png" href="Ícone/woman-hair (1).png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <main class="auth-shell">
+        <section class="auth-highlight">
+            <a href="index.html" class="auth-brand">
+                <img src="Ícone/woman-hair (2).png" alt="Logomarca Bella Hair">
+                <div>
+                    <span>Bella Hair</span>
+                    <small>Área da cliente</small>
+                </div>
+            </a>
+            <div>
+                <p class="auth-eyebrow">Perfil</p>
+                <h1>Bem-vinda à sua área exclusiva</h1>
+                <p>Aqui você pode visualizar seus dados cadastrados e continuar sua experiência com a Bella Hair.</p>
+            </div>
+        </section>
+
+        <section class="auth-card">
+            <h2>Seus dados</h2>
+            <p class="auth-subtitle">Informações registradas no sistema local do projeto.</p>
+            <div class="input-group">
+                <span>Nome</span>
+                <div class="input-field">
+                    <strong id="nomeUsuario"></strong>
+                </div>
+            </div>
+            <div class="input-group">
+                <span>E-mail</span>
+                <div class="input-field">
+                    <strong id="emailUsuario"></strong>
+                </div>
+            </div>
+            <button type="button" onclick="logout()">Sair</button>
+        </section>
+    </main>
+
+    <script src="perfil.js"></script>
+</body>
+</html>

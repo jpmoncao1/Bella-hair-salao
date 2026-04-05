@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Bella Hair</title>
+    <link rel="icon" type="image/png" href="Ícone/woman-hair (1).png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <main class="auth-shell">
+        <section class="auth-highlight">
+            <a href="index.html" class="auth-brand">
+                <img src="Ícone/woman-hair (2).png" alt="Logomarca Bella Hair">
+                <div>
+                    <span>Bella Hair</span>
+                    <small>Crie sua conta para agilizar seus agendamentos</small>
+                </div>
+            </a>
+            <div>
+                <p class="auth-eyebrow">Cadastro rápido</p>
+                <h1>Tenha uma conta para acessar o salão com mais praticidade</h1>
+                <p>Salve seus dados e utilize a área da cliente para ter uma navegação mais organizada e profissional.</p>
+            </div>
+        </section>
+
+        <section class="auth-card">
+            <h2>Criar conta</h2>
+            <p class="auth-subtitle">Preencha seus dados para fazer parte da Bella Hair.</p>
+            <form id="cadastro-form">
+                <label class="input-group">
+                    <span>Nome completo</span>
+                    <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+                </label>
+                <label class="input-group">
+                    <span>E-mail</span>
+                    <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" placeholder="Digite seu e-mail" required>
+                    </div>
+                </label>
+                <label class="input-group">
+                    <span>Senha</span>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="senha" placeholder="Crie uma senha" required>
+                    </div>
+                </label>
+                <button type="submit">Cadastrar</button>
+                <p id="cadastro-message" class="auth-message" aria-live="polite"></p>
+            </form>
+            <p class="extra">Já possui conta? <a href="login.html">Entrar</a></p>
+        </section>
+    </main>
+
+    <script src="cadastro.js"></script>
+</body>
+</html>

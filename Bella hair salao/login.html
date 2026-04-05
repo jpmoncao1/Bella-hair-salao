@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Bella Hair</title>
+    <link rel="icon" type="image/png" href="Ícone/woman-hair (1).png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <main class="auth-shell">
+        <section class="auth-highlight">
+            <a href="index.html" class="auth-brand">
+                <img src="Ícone/woman-hair (2).png" alt="Logomarca Bella Hair">
+                <div>
+                    <span>Bella Hair</span>
+                    <small>Beleza com atendimento acolhedor</small>
+                </div>
+            </a>
+            <div>
+                <p class="auth-eyebrow">Área da cliente</p>
+                <h1>Entre para acompanhar sua experiência com a Bella Hair</h1>
+                <p>Faça login para acessar seus dados, continuar seus agendamentos e navegar pelo site com mais praticidade.</p>
+            </div>
+        </section>
+
+        <section class="auth-card">
+            <h2>Login</h2>
+            <p class="auth-subtitle">Informe seu e-mail e sua senha para continuar.</p>
+            <form id="login-form">
+                <label class="input-group">
+                    <span>E-mail</span>
+                    <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Digite seu e-mail" required>
+                    </div>
+                </label>
+                <label class="input-group">
+                    <span>Senha</span>
+                    <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Digite sua senha" required>
+                    </div>
+                </label>
+                <button type="submit">Entrar</button>
+                <p id="login-message" class="auth-message" aria-live="polite"></p>
+            </form>
+            <p class="extra">Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+        </section>
+    </main>
+
+    <script src="login.js"></script>
+</body>
+</html>

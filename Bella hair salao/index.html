@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Hair | Beleza, cuidado e bem-estar</title>
+    <meta name="description" content="Bella Hair: salão de beleza com serviços de cabelo, unhas, maquiagem, estética facial e bem-estar.">
+    <link rel="icon" type="image/png" href="Ícone/woman-hair (1).png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <a class="brand-link" href="#inicio" aria-label="Ir para o início da Bella Hair">
+                <img class="brand-mark" src="Ícone/woman-hair (2).png" alt="Logomarca Bella Hair">
+                <div class="brand-text">
+                    <span class="brand-name">Bella Hair</span>
+                    <span class="brand-tagline">Beleza com elegância, cuidado e autoestima</span>
+                </div>
+            </a>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav class="main-nav" id="menu-principal">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#agendamento">Agendamento</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Alternar tema">
+            <i class="fas fa-moon"></i>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-copy">
+                <span class="eyebrow">Experiência premium em beleza</span>
+                <h1>Seu momento de cuidado começa na Bella Hair</h1>
+                <p>Realçamos a sua beleza com atendimento acolhedor, profissionais qualificados e um ambiente pensado para oferecer conforto, confiança e bem-estar em cada detalhe.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#agendamento">Agendar horário</a>
+                    <a class="btn btn-secondary" href="#servicos">Conhecer serviços</a>
+                </div>
+                <ul class="hero-highlights">
+                    <li><i class="fas fa-check-circle"></i> Atendimento personalizado</li>
+                    <li><i class="fas fa-check-circle"></i> Ambiente elegante e confortável</li>
+                    <li><i class="fas fa-check-circle"></i> Agendamento rápido e organizado</li>
+                </ul>
+            </div>
+            <div class="hero-panel">
+                <div class="hero-card">
+                    <p class="hero-card-title">Horários em destaque</p>
+                    <div class="slot-list">
+                        <span>Segunda a sábado</span>
+                        <strong>08h às 19h</strong>
+                    </div>
+                    <div class="slot-list">
+                        <span>Atendimento express</span>
+                        <strong>Escova, unhas e maquiagem</strong>
+                    </div>
+                    <div class="slot-list">
+                        <span>Especialidades</span>
+                        <strong>Cabelos, unhas, estética facial e bem-estar</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="servicos">
+            <div class="section-heading">
+                <span class="eyebrow">Nossos serviços</span>
+                <h2>Tratamentos que valorizam sua beleza natural</h2>
+                <p>Selecionamos serviços completos para que cada cliente tenha uma experiência acolhedora, eficiente e sofisticada do início ao fim.</p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="Profissional cuidando do cabelo">
+                    <div class="service-content">
+                        <span class="service-badge">Cabelo</span>
+                        <h3>Cortes, hidratações e finalizações</h3>
+                        <p>Transforme o visual com técnicas modernas, tratamentos capilares e acabamento impecável.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80" alt="Serviço de manicure">
+                    <div class="service-content">
+                        <span class="service-badge">Unhas</span>
+                        <h3>Manicure e esmaltação com capricho</h3>
+                        <p>Cuide das unhas com acabamento delicado, higienização adequada e visual elegante.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=80" alt="Tratamento de estética facial">
+                    <div class="service-content">
+                        <span class="service-badge">Estética Facial</span>
+                        <h3>Limpeza de pele e revitalização</h3>
+                        <p>Realce a luminosidade da pele com cuidados que promovem saúde, leveza e autoestima.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=900&q=80" alt="Momento de relaxamento e bem-estar">
+                    <div class="service-content">
+                        <span class="service-badge">Corpo e Bem-estar</span>
+                        <h3>Relaxamento e autocuidado</h3>
+                        <p>Desfrute de um momento de pausa com experiências pensadas para renovar corpo e mente.</p>
+                    </div>
+                </article>
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80" alt="Aplicação profissional de maquiagem">
+                    <div class="service-content">
+                        <span class="service-badge">Maquiagem</span>
+                        <h3>Produção para eventos e ocasiões especiais</h3>
+                        <p>Valorize seus traços com maquiagem profissional para o dia a dia, festas ou eventos.</p>
+                    </div>
+                </article>
+                <article class="service-card service-card-accent">
+                    <div class="service-content">
+                        <span class="service-badge">Diferencial Bella Hair</span>
+                        <h3>Atendimento com cuidado em cada etapa</h3>
+                        <p>Recepção atenciosa, agendamento organizado e uma jornada acolhedora para fidelizar clientes.</p>
+                        <ul class="benefit-list">
+                            <li>Confirmação visual do agendamento</li>
+                            <li>Escolha de horário e profissional</li>
+                            <li>Resumo da reserva logo após o envio</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="schedule-section" id="agendamento">
+            <div class="section-heading section-heading-light">
+                <span class="eyebrow">Agendamento inteligente</span>
+                <h2>Reserve seu horário com mais praticidade</h2>
+                <p>Preencha seus dados, selecione o serviço ideal e visualize a confirmação da sua solicitação em tempo real.</p>
+            </div>
+            <div class="schedule-layout">
+                <div class="schedule-info">
+                    <div class="info-card">
+                        <h3>Como funciona</h3>
+                        <ul>
+                            <li><i class="fas fa-calendar-alt"></i> Escolha data e horário disponíveis.</li>
+                            <li><i class="fas fa-user-tie"></i> Selecione o profissional desejado.</li>
+                            <li><i class="fas fa-comment-dots"></i> Adicione observações para personalizar o atendimento.</li>
+                        </ul>
+                    </div>
+                    <div class="summary-card" id="booking-summary" aria-live="polite">
+                        <p class="summary-label">Resumo do agendamento</p>
+                        <h3 id="summary-service">Nenhum serviço selecionado</h3>
+                        <p id="summary-date">Escolha um serviço, uma data e um horário.</p>
+                        <p id="summary-professional">Profissional: a definir</p>
+                    </div>
+                </div>
+                <div class="form-card">
+                    <form id="form-agendamento">
+                        <div class="form-grid">
+                            <label>Nome completo
+                                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                            </label>
+                            <label>E-mail
+                                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+                            </label>
+                            <label>Telefone
+                                <input type="tel" id="telefone" name="telefone" placeholder="(71) 99999-9999" required>
+                            </label>
+                            <label>Serviço
+                                <select id="servico" name="servico" required>
+                                    <option value="">Selecione um serviço</option>
+                                    <option value="Cabelo">Cabelo</option>
+                                    <option value="Unhas">Unhas</option>
+                                    <option value="Estética Facial">Estética Facial</option>
+                                    <option value="Corpo e Bem-estar">Corpo e Bem-estar</option>
+                                    <option value="Maquiagem">Maquiagem</option>
+                                </select>
+                            </label>
+                            <label>Data
+                                <input type="date" id="data" name="data" required>
+                            </label>
+                            <label>Horário
+                                <select id="horario" name="horario" required>
+                                    <option value="">Selecione um horário</option>
+                                    <option value="08:00">08:00</option>
+                                    <option value="09:30">09:30</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="13:30">13:30</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="17:30">17:30</option>
+                                </select>
+                            </label>
+                            <label>Profissional
+                                <select id="profissional" name="profissional" required>
+                                    <option value="">Selecione um profissional</option>
+                                    <option value="Ana - Especialista em cabelos">Ana - Especialista em cabelos</option>
+                                    <option value="Clara - Nail designer">Clara - Nail designer</option>
+                                    <option value="Juliana - Estética facial">Juliana - Estética facial</option>
+                                    <option value="Equipe Bella Hair">Equipe Bella Hair</option>
+                                </select>
+                            </label>
+                            <label class="full-width">Observações
+                                <textarea id="observacoes" name="observacoes" rows="4" placeholder="Conte se deseja um atendimento específico, evento especial ou preferência."></textarea>
+                            </label>
+                        </div>
+                        <button class="btn btn-primary submit-btn" type="submit">Confirmar agendamento</button>
+                    </form>
+                    <p class="form-message" id="mensagem" aria-live="polite"></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials-section" id="depoimentos">
+            <div class="section-heading">
+                <span class="eyebrow">Experiência das clientes</span>
+                <h2>Um ambiente pensado para encantar</h2>
+            </div>
+            <div class="testimonial-grid">
+                <article class="testimonial-card">
+                    <p>"Atendimento excelente, ambiente lindo e profissionais muito atenciosas. Saí me sentindo renovada."</p>
+                    <strong>Mariana Souza</strong>
+                </article>
+                <article class="testimonial-card">
+                    <p>"O sistema de agendamento ficou muito prático e o serviço foi impecável. Recomendo com tranquilidade."</p>
+                    <strong>Camila Oliveira</strong>
+                </article>
+                <article class="testimonial-card">
+                    <p>"A Bella Hair transmite cuidado em cada detalhe, desde a recepção até o resultado final."</p>
+                    <strong>Renata Santos</strong>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contato">
+        <div>
+            <h2>Bella Hair</h2>
+            <p>Rua das Flores, 125 - Salvador, Bahia</p>
+            <p>Segunda a sábado, das 08h às 19h</p>
+        </div>
+        <div class="footer-actions">
+            <a href="tel:+5571982344578" class="contact-chip">
+                <i class="fas fa-phone"></i>
+                <span>(71) 98234-4578</span>
+            </a>
+            <a href="https://wa.me/5571982344578" target="_blank" rel="noopener noreferrer" class="contact-chip whatsapp">
+                <i class="fab fa-whatsapp"></i>
+                <span>Falar no WhatsApp</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
